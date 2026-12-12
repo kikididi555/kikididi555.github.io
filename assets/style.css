@@ -32,9 +32,6 @@ img{max-width:100%;display:block}
 h1.title{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.12em;text-align:center;font-size:26px;line-height:1.25;margin:22px 0 14px}
 h1.big{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.1em;text-align:center;font-size:38px;line-height:1.1;margin:26px 0 6px}
 .kicker{text-align:center;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);margin:0 0 22px}
-.home-photo{margin:26px auto 0;padding:0}
-.home-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-@media(min-width:720px){.home-photo{max-width:460px}}
 .band{background:#000;color:#fff;text-align:center;font-family:Georgia,"Times New Roman",serif;letter-spacing:.22em;font-size:18px;padding:14px 12px;margin:0}
 .lede{text-align:center;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:20px;line-height:1.5;margin:26px auto;max-width:30em}
 h2.h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.18em;text-transform:uppercase;text-align:center;font-size:15px;margin:26px 0 8px}
@@ -119,3 +116,9 @@ p a, li a{text-decoration:underline;text-underline-offset:2px}
 /* subtle doodle accents */
 .doodle{display:block;width:104px;height:9px;margin:18px auto;color:var(--accent);opacity:.75}
 .section-label{font-family:Georgia,"Times New Roman",serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);text-align:center;margin:34px 0 2px}
+
+/* home page: olive band on the top bar */
+body.home .topbar{background:var(--band);border-bottom-color:rgba(246,242,234,.30);margin:0 -20px;padding:16px 20px 12px}
+body.home .topbar .brand{color:#f8f4ea}
+body.home .topbar span{color:#e4ddc9}
+body.home .lede{margin-top:34px}
