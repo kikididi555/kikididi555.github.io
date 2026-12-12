@@ -1,0 +1,19 @@
+/* decorative stars: pale yellow, kept outside the text column */
+.stars{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.stars .rail{position:absolute;top:0;bottom:0;width:calc((100% - var(--col,680px)) / 2 - 6px)}
+.stars .rail.l{left:0}
+.stars .rail.r{right:0}
+@media(max-width:719px){
+  .stars{top:72px}
+  .stars .rail{width:20px}
+  .stars .rail svg{left:2px !important;max-width:15px;max-height:15px}
+  .stars .rail svg:nth-child(even){left:4px !important}
+}
+.stars svg{position:absolute;display:block;fill:#d3bd6d;opacity:.62}
+.stars svg.hi{opacity:.85}
+@media(max-width:719px){.stars svg{opacity:.68}}
+/* pinned clear of the hero hairline and the pale yellow kicker on a phone */
+/* rail starts 72px down, so 63px here = 135px from the top of the page:
+   the gap between the hero hairline and the pale yellow kicker */
+@media(max-width:719px){.stars svg.pin{top:63px !important}}
+@media(max-width:719px){.stars svg.pin.low{top:398px !important}}
