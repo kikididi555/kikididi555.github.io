@@ -15,7 +15,7 @@
 /* olive top bar and nav sit on paper above the full-bleed hero */
 .nav{padding-bottom:16px}
 
-@media(min-width:600px){.hero{padding-top:76px;min-height:620px}.hero-title{font-size:82px}.hero-photo{object-position:50% 70%}.hero::after{background:linear-gradient(180deg,rgba(38,47,30,.80) 0%,rgba(38,47,30,0) 17%),linear-gradient(0deg,rgba(38,47,30,.84) 0%,rgba(38,47,30,0) 22%),linear-gradient(100deg,rgba(38,47,30,.93) 0%,rgba(38,47,30,.86) 34%,rgba(38,47,30,.42) 70%,rgba(38,47,30,.24) 100%)}}
+@media(min-width:600px){.hero{padding-top:76px;min-height:620px}.hero-title{font-size:82px}.hero-photo{object-position:50% 58%}.hero::after{background:linear-gradient(180deg,rgba(38,47,30,.80) 0%,rgba(38,47,30,0) 17%),linear-gradient(0deg,rgba(38,47,30,.84) 0%,rgba(38,47,30,0) 22%),linear-gradient(100deg,rgba(38,47,30,.93) 0%,rgba(38,47,30,.86) 34%,rgba(38,47,30,.42) 70%,rgba(38,47,30,.24) 100%)}}
 
 .work-sec{margin:40px 0 0}
 .work-h{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:400;font-size:21px;margin:0 0 6px}
