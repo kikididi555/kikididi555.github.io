@@ -122,3 +122,6 @@ p a, li a{text-decoration:underline;text-underline-offset:2px}
 .topbar .brand{color:#f8f4ea}
 .topbar span{color:#e4ddc9}
 body.home .lede{margin-top:34px}
+
+/* clearly marked placeholders the owner fills in herself */
+.kiki-note{border:1px dashed #b2542b;background:#f7f1ea;color:#8c3a17;font-size:13px;line-height:1.5;padding:10px 12px;margin:14px 0 4px}
