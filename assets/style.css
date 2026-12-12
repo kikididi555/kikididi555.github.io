@@ -118,7 +118,7 @@ p a, li a{text-decoration:underline;text-underline-offset:2px}
 .section-label{font-family:Georgia,"Times New Roman",serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2);text-align:center;margin:34px 0 2px}
 
 /* home page: olive band on the top bar */
-body.home .topbar{background:var(--band);border-bottom-color:rgba(246,242,234,.30);margin:0 -20px;padding:16px 20px 12px}
-body.home .topbar .brand{color:#f8f4ea}
-body.home .topbar span{color:#e4ddc9}
+.topbar{background:var(--band);border-bottom-color:rgba(246,242,234,.30);margin:0 -20px;padding:16px 20px 12px}
+.topbar .brand{color:#f8f4ea}
+.topbar span{color:#e4ddc9}
 body.home .lede{margin-top:34px}
