@@ -17,3 +17,16 @@
    the gap between the hero hairline and the pale yellow kicker */
 @media(max-width:719px){.stars svg.pin{top:63px !important}}
 @media(max-width:719px){.stars svg.pin.low{top:398px !important}}
+
+/* phone: a few stars scattered into the empty bands inside the content area,
+   so the page does not read as two vertical columns */
+.stars-m{display:none}
+@media(max-width:719px){
+  .stars-m{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+  .stars-m svg{position:absolute;display:block;fill:#d3bd6d;opacity:.55}
+  .stars-m svg.hi{opacity:.8}
+}
+
+/* on a phone the side rails read as two vertical columns, so they are replaced
+   by the scattered layer above */
+@media(max-width:719px){.stars{display:none}}
